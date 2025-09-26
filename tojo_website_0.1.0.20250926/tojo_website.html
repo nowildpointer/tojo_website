@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="ie=edge" http-equiv="X-UA-Compatible"/>
+<title>株式会社東上コンサルティング</title>
+<link href="assets/css/jSlider.min.css" rel="stylesheet"/>
+<style>
+    html,body,div,h1,h2,h3,h4,h5,h6,p,img,dl,dt,dd,ol,ul,li,table,caption,tbody,tfoot,thead,tr,th,td,form,fieldset,embed,object,applet,header,nav,section,strong,footer,a img{border:0px;margin:0px;padding:0px}ul{list-style:none}.gl{float:left}.gr{float:right}.gclear{clear:both;font-size:0;overflow:hidden;height:0;}
+article, aside, details, figcaption, figure, footer, header, hgroup, nav, section { display: block; }
+audio, canvas, video {display: inline-block; *display: inline; *zoom: 1;}
+audio:not([controls]) { display: none; }
+[hidden] { display: none; }
+
+body{color:black;font:12px/1.5 "微软雅黑", arial, \5b8b\4f53;
+min-width: 1190px;overflow: hidden;
+}
+a{text-decoration:none;color:black;}a:visited{/*color:black*/}a:hover,a:active,a:focus{ color: #e4007f; text-decoration: none; outline: none; }
+html{overflow-x:hidden}
+.clearfix:before,.clearfix:after {content:"";display:table;}
+.clearfix:after {clear:both;overflow:hidden;}
+.clearfix {zoom:1;}
+.pubW {
+  width:980px;
+}
+.center {
+  margin:0px auto;
+}
+
+.section{width: 1135px;margin:0px auto;overflow: hidden;}
+
+    .am-slider-default .am-viewport{
+      max-height: 700px;
+    }
+    .product2-main .am-g .am-u-md-3 {
+      text-align: center;
+      margin-top: 50px;
+    }
+    .product2-main .am-g .am-u-md-3 h3 {
+      font-size: 18px;
+    }
+    .product2-main .am-g .am-u-md-3 p {
+      font-size: 14px;
+    }
+    .section {
+      padding: 50px 0;
+    }
+    .nav-contain .nav-inner .nav li {
+      float: left;
+      font-size: 14px;
+      padding: 10px 22px;
+      border-right: 1px solid #D8D8D8;
+      color: #666;
+      font-weight: 600
+    }
+    .nav-contain .nav-inner .nav .image {
+      position: relative;
+      bottom: -3.5px;
+    }
+    .top-content {
+      width: 100%;
+      background: #F5F5F7;
+      border-top: 1px solid #CFCFCF;
+      border-bottom: 1px solid #CFCFCF;
+      text-align: center;
+      color: #666;
+      padding-bottom: 30px;
+    }
+    .am-g .news-title {
+      text-align: center;
+      font-size: 28px;
+      color: #91D5F2;
+      margin-bottom: 30px;
+    }
+    .am-g .news-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+    }
+    .am-g .news-item {
+      width: 330px;
+      border: 1px solid #f1f1f1;
+      box-sizing: border-box;
+      margin-bottom: 10px;
+      margin-left:35px;
+    }
+    .am-g .item-title {
+      color: #666;
+      /* border-bottom: 1px solid #D5D5D5; */
+      margin: 5px 10px 0 10px;
+      padding-bottom: 5px;
+    }
+    .am-g .item-content {
+      font-size: 10px;
+      color: #999;
+      padding: 5px 10px 10px 10px;
+    }
+    .news-list-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dashed #D8D6D7;
+      padding: 15px 0;
+    }
+    .news-section-title {
+      text-align: center;
+      font-size: 28px;
+      color: #91D5F2;
+      margin-bottom: 30px;
+    }
+    .news-date {
+      color: #91D6F2;
+      font-weight: 700;
+    }
+    .news-text {
+      font-weight: 600;
+      color: #666;
+    }
+    #nav-container {
+      display: none;
+    }
+    .nav-a:hover {
+      color: #333 !important;
+      background: none !important;
+    }
+    .hx-bottom {
+      width:100%;
+      background:#7F7F7F;
+      padding:20px 0px;
+    }
+    .hx-bottom p {
+      margin: 0px;
+    }
+
+    .theme-mask{z-index:10000;position:fixed; _position:absolute;left:0;top:0;width:100%;height:100%;background:#000;opacity:0.5;filter:alpha(opacity=50);-moz-opacity:0.5; display:none; }
+    .popover1{ width:360px; height:400px; z-index:100001; position:fixed; top:50%;left:50%; background:#fff; margin:-200px 0 0 -180px;   box-shadow:1px 1px 6px 3px rgba(0,0,0,.2); display:none; text-align:center;}
+    .popover1 dl{ margin-top:60px; font-size:14px; color:#333; line-height:40px;}
+    .popover1 dl a{ width:110px; height:40px; background:#ff4a00; color:#fff; display:inline-block; border-radius:2px; font-size:14px;}
+
+    .pagess {clear: both;height: 30px;margin: 20px;overflow: hidden;margin-left: 0px;text-align: center;}
+    .pagess ul li { display:inline-block;border: 1px solid #ccc;padding: 2px 9px;margin: 0 3px;line-height: 20px;background: #fff;}
+    .pagess ul li:hover{ background:#ff4a00; color:#fff;border: 1px solid #ff4a00}
+    .pagess ul li.thisclass {display: inline-block;border: 1px solid #fff;padding: 2px 9px;margin: 0 3px;background: #ff4a00;color: #fff;}
+    .pagess ul li.thisclass a {color: #fff;}
+    .pagess ul li a{ display:block; color:#666}
+    .pagess ul li a:hover {color: #fff;}
+
+    .side-panel {position:fixed; width:50px; bottom:150px; right:50px; z-index:99999999999; }
+    .side-bar>a {width:50px;height:50px;  position: relative; text-align: center; margin-bottom:10px;  display:block; cursor:pointer; float:left; border-radius:50%; background:rgba(51,51,51,.9);  box-shadow:0 0 8px 0 rgba(0,0,0,.2); transition:all .3s ease-out; }
+    .side-bar>a:hover{ background:#ff4a00;}
+    .side-bar a.gotop:hover{ background:#222;}
+
+    .side-bar a.qq i{ background:url(http://www.tjb2c.com/style/images/side_03.png) no-repeat; width:24px; height:26px; display:block; margin:10px auto;}
+
+    .side-bar .dh{ width:50px;height:50px; position: relative; text-align: center; margin-bottom:10px;  display:block; cursor:pointer; float:left; display:block; border-radius:50%; background:rgba(51,51,51,.9);  box-shadow:0 0 8px 0 rgba(0,0,0,.2); transition:all .3s ease-out; }
+    .side-bar .dh:hover{ background:#ff4a00;}
+    .side-bar .dh i{ background:url(http://www.tjb2c.com/style/images/side_06.png) no-repeat; width:23px; height:23px; display:block; margin:14px auto;}
+    .side-bar a.wx i{ background:url(http://www.tjb2c.com/style/images/side_10.png) no-repeat; width:26px; height:22px; display:block; margin:14px auto;}
+    .side-bar a.gotop i{ background:url(http://www.tjb2c.com/style/images/side_14.png) no-repeat; width:23px; height:13px; display:block; margin:17px auto;}
+
+    .side-bar .dh .hide{  width:166px;  position:absolute; left:-166px; top:-35px;}
+    .side-bar .dh .hied_con{ width:170px; background:#222; border-radius:4px; color:#fff;  padding:5px 0 15px 0;box-shadow:0 0 8px 0 rgba(0,0,0,.2); transition:width .3s ease-in-out; display:none;}
+    .side-bar .dh:hover .hied_con{ display:block }
+    .side-bar .dh .hied_con:after{ content:""; width:10px; height:10px; background:#222; position:absolute; right:11px; top:58px; transform:rotate(45deg);}
+
+
+    .side-bar .dh .hide dl{ width:140px; margin:0 auto; overflow:hidden; text-align:left; line-height:22px; font-size:12px; margin-top:10px;}
+    .side-bar .dh .hide dl dt a{ color:#fff; font-family:Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif; font-size:16px; font-weight:bold; }
+
+    /*li*/
+    #al1{padding:20px 0; border-bottom:1px dotted #CCCCCC; overflow:hidden; width: 1135px;transition: all 0.3s linear 0s;}
+    #al1 ul{ display: block;}
+
+    #al1 ul li {height:63px;float:left;margin:0px 5px 10px 6px;width:19%;}
+    #al1 ul li a{background:#dceef6;color:#000;text-decoration:none;font-size:16px;height:63px;line-height:63px;overflow:hidden;display:block;transition:all 0.3s linear 0s;border-radius:3px; position:relative}
+
+    #al1 ul li a:hover,#al1 ul li #yes{ background:#91D5F2}
+    #al1 ul li em {width:19%;/*text-align:center;*/vertical-align:middle;position:relative;display: table-cell;font-size:0;}
+    #al1 ul li em span {*position:absolute; top:50%;font-size:0;}
+    #al1 ul li em span img {position:relative; top:8px; padding:0 10px;}
+    #al1 ul li em i{font-size: 14px;font-style:normal;white-space:nowrap;text-align:center;vertical-align:top;}
+  </style>
+</head>
+<body>
+<div class="layout">
+<!--===========layout-header================-->
+<div class="layout-header am-hide-sm-only">
+<div class="header-box" data-am-sticky="">
+<!--nav start-->
+<div class="nav-contain">
+<div style="width:100%;height:30px;background:#8FD6F2;">
+<div style="float:right;color:white;padding:5px 20px 0 0;font-size:12px;">
+<a href="/zh-CN">简体中文</a>   
+            <a href="file:///C:/cursor_test/3.0/index.html">日本語</a>
+</div>
+</div>
+<div class="nav-inner" style="position:relative;width:1135px;margin:20px auto 15px auto;">
+<ul class="am-nav am-nav-pills am-nav-justify" style="position:relative">
+<li class="">
+<a href="/zh-CN">
+<img alt="" src="assets/img/logo.jpg" style="width:180px;"/>
+</a>
+</li>
+<li style="position:absolute;right:0;top:0px;">
+<div><span style="font-weight: bold; color: #46acc8;">株式会社東上コンサルティング</span></div>
+<div><span style="font-weight: bold; color: #46acc8;">Tojo Consulting Co., Ltd.</span></div>
+<div><span style="font-size: x-small;">〒104-0061 東京都中央区銀座一丁目27番8号 セントラルビル703号    TEL:03-6868-7774</span></div>
+</li>
+</ul>
+</div>
+</div>
+<!--nav end-->
+</div>
+</div>
+</div>
+<!--===========layout-container================-->
+<ul class="side-panel side-bar" id="side-bar">
+<a class="qq" href="http://wpa.qq.com/msgrd?v=3&amp;uin=qqhao&amp;site=qq&amp;menu=yes" target="_blank" title="株式会社東上コンサルティング"><i></i></a><span class="dh"><i></i><div class="hide">
+<div class="hied_con"><dl>
+<dt>電話</dt><dt><a href="tel:03-6868-7774">03-6868-7774</a></dt></dl><dl><dt>メールボックス</dt>
+<dt>info@tojo-consulting.com</dt>
+</dl></div></div></span>
+<!--<a title="" href="javascript:;" class="wx weixin2"><i></i></a>-->
+<a class="gotop" href="javascript:;" style="display: none;" title=""><i></i></a></ul>
+<div class="eject">
+<div class="theme-mask"></div>
+<div class="popover1">
+<dl>
+<dd> <img src="/style/images/dierwei_03.jpg"/> </dd>
+<dt> 扫描二维码关注我们： </dt>
+<dt> <a class="close" href="javascript:void(0)">确 认</a> </dt>
+</dl>
+</div>
+</div>
+<!--<div class="layout-container">
+    <div class="am-slider am-slider-default">
+      <ul class="am-slides">
+        <li>
+          <img style="width: 100%;" src="/assets/images/haibaotu.jpg" />
+        </li>
+      </ul>
+    </div>
+  </div>-->
+<div class="jSlider" data-loop="true" data-speed="1000" data-transition="slide" id="hero-slider">
+<div><img src="assets/img/haibaotu.jpg" style="width: 30%;display:block;margin:0 auto;"/></div>
+<div><img src="assets/img/haibaotu2.jpg" style="width: 30%;display:block;margin:0 auto;"/></div>
+<div><img src="assets/img/haibaotu3.jpg" style="width: 30%;display:block;margin:0 auto;"/></div>
+</div>
+<div class="nav-contain" id="nav-container" style="background:#F2F2F2">
+<div class="nav-inner" style="width:1300px;margin:100px auto;overflow: hidden;">
+<ul class="am-nav am-nav-pills am-nav-justify nav">
+<li style="border-left:1px solid #D8D8D8;">
+<a class="nav-a" href="/zh-CN">
+<span class="image">
+<img src="assets/img/shouyebiaoti1.png"/>
+</span> ホームページ
+          </a>
+</li>
+<li>
+<a class="nav-a" href="http://kaikoujp.com/zh-CN/column/12">
+<span class="image">
+<img src="assets/img/shouyebiaoti1.png"/>
+</span>について
+              </a>
+</li>
+<li>
+<a class="nav-a" href="http://kaikoujp.com/zh-CN/column/13">
+<span class="image">
+<img src="assets/img/shouyebiaoti1.png"/>
+</span>経営コンサルティング
+              </a>
+</li>
+<li>
+<a class="nav-a" href="http://kaikoujp.com/zh-CN/column/15">
+<span class="image">
+<img src="assets/img/shouyebiaoti1.png"/>
+</span>事業戦略支援
+              </a>
+</li>
+<li>
+<a class="nav-a" href="http://kaikoujp.com/zh-CN/column/17">
+<span class="image">
+<img src="assets/img/shouyebiaoti1.png"/>
+</span>組織改革支援
+              </a>
+</li>
+<li>
+<a class="nav-a" href="http://kaikoujp.com/zh-CN/column/18">
+<span class="image">
+<img src="assets/img/shouyebiaoti1.png"/>
+</span>海外進出支援
+              </a>
+</li>
+<li>
+<a class="nav-a" href="http://kaikoujp.com/zh-CN/column/19">
+<span class="image">
+<img src="assets/img/shouyebiaoti1.png"/>
+</span>パートナー募集
+              </a>
+</li>
+<li>
+<a class="nav-a" href="http://kaikoujp.com/zh-CN/column/33">
+<span class="image">
+<img src="assets/img/shouyebiaoti1.png"/>
+</span>人材募集
+              </a>
+</li>
+</ul>
+</div>
+</div>
+
+<div class="top-content" style="font-size: 16px;">
+<p> </p>
+<div style="text-align: center; font-weight: 700;">当社について</div>
+<div style="width: 70%; margin: 8px auto 0; color: #666; line-height: 1.9; text-align: left;">
+  <p>当社は、企業の持続的な成長と価値向上を支援する総合コンサルティングファームです。経営戦略の立案から実行支援まで、実効性の高いソリューションをご提供いたします。</p>
+  <div style="margin-top: 10px; font-weight: 700; color: #46acc8;">主なサービス</div>
+  <ul style="margin-top: 6px; padding-left: 18px;">
+    <li>不動産の売買・賃貸・管理に関するコンサルティング</li>
+    <li>市場調査・データ分析・情報提供</li>
+    <li>医療・ヘルスケア分野の情報提供および海外受診支援</li>
+    <li>医療機関とのマッチング／受診手続き代行</li>
+    <li>医療滞在ビザ取得支援・身元保証</li>
+    <li>旅行業（旅行業法に基づく）およびその代理業</li>
+    <li>通訳・翻訳サービス</li>
+    <li>人材派遣・有料職業紹介</li>
+    <li>Webサイトの企画・制作・運営</li>
+  </ul>
+</div>
+
+<div style="text-align: center;">TOJO CONSULTING CO., LTD</div>
+</div>
+<div class="section">
+<div class="container">
+<!--index-container start-->
+<div class="index-container" style="margin-top: 0;">
+<div class="am-g">
+<div class="news-title">新着情報</div>
+<div class="news-content">
+<div class="news-item">
+<a href="assets/img/eguqwn6oqk.jpg" style="text-align: center; display: block;">
+<img src="assets/img/eguqwn6oqk.jpg" style="width:328px; display: block; margin: 0 auto;"/>
+</a>
+<div class="item-title">
+<a href="assets/img/eguqwn6oqk.jpg">令和7年7月５日（土）坂戸店セミナー開催！</a>
+</div>
+<div class="item-content">
+リフォームの積立金が、共済組合に加入すれば経費算入できます！
+所得税、住民税を抑え、ご自分のアパート、マンションにまだまだ20年以上
+活躍して、稼いでもらいましょう！
+　また、修繕積立金は、相続税対象外に、相続税対策にもなります。
+是非、坂戸店セミナーを聞き、お勉強してみて下さい！
+
+                        </div>
+</div>
+<div class="news-item">
+<a href="assets/img/5sjs89a7hm.jpg" style="text-align: center; display: block;">
+<img src="assets/img/5sjs89a7hm.jpg" style="width:328px; display: block; margin: 0 auto;"/>
+</a>
+<div class="item-title">
+<a href="assets/img/5sjs89a7hm.jpg">大規模修繕共済セミナー開催5月３１日！
+</a>
+</div>
+<div class="item-content">
+前１０時から１２時　
+
+東松山市民文化センター　１階　大会議室にて
+第一部　大規模修繕経費化セミナー　　　講師　組合本部　篠田治久氏
+第二部　築後３０年からの満室経営！　　講師　東上不動産　前田伸也
+参加費　無料　予約制です。
+参加ご希望の方は、㈱東上不動産　各店へ
+
+                        </div>
+</div>
+<div class="news-item">
+<a href="assets/img/17472fjnqk.jpg" style="text-align: center; display: block;">
+<img src="assets/img/17472fjnqk.jpg" style="width:328px; display: block; margin: 0 auto;"/>
+</a>
+<div class="item-title">
+<a href="assets/img/17472fjnqk.jpg">松桜会オーナー様セミナー開催！</a>
+</div>
+<div class="item-content">
+"第１３３回松桜会オーナーセミナー開催！
+２０２５年５月３１日（土）　無料予約制です！
+開催時間　１0：００～１２：００　                           
+場所：東松山市文化センター１階　大会議室                           
+【第１部】　大規模修繕共済制度について                          
+外壁や屋根、共用部の大規模修繕をする為に毎年少しずつお金をためているオーナー様も多いと思います。その積立金が経費として計上できる制度が東松山周辺では㈱東上不動産の管理オーナー様のみが活用できます。                          
+お気軽にお問合せ下さい。
+                        </div>
+</div>
+</div>
+</div>
+</div>
+<!--index-container end-->
+</div>
+</div>
+
+<div style="width:100%;background:#FBF9FA">
+<div class="news-section-title" style="padding:50px 0px 0px 0px;">
+     情報
+    </div>
+<div style="width:100%">
+<img src="assets/img/img4.png" style="width:100%"/>
+</div>
+<div class="section" style="padding:0px;">
+<div style="width:60%;margin:50px auto">
+<!--<a href="/zh-CN/news/19" class="news-list-item">-->
+<a class="news-list-item" href="javascript:void(0)">
+<div>
+<img src="assets/img/xinwenbiaoti.png"/>
+                   
+                <span class="news-date">2024年08月31日</span>
+                     
+                <span class="news-break"></span>
+<span class="news-text">インターンシップ受け入れ！</span>
+</div>
+<div>
+<img src="assets/img/bofang.png"/>
+</div>
+</a>
+<!--<a href="/zh-CN/news/18" class="news-list-item">-->
+<a class="news-list-item" href="javascript:void(0)">
+<div>
+<img src="assets/img/xinwenbiaoti.png"/>
+                   
+                <span class="news-date">2022年11月13日</span>
+                     
+                <span class="news-break"></span>
+<span class="news-text">サツマイモ収穫！！</span>
+</div>
+<div>
+<img src="assets/img/bofang.png"/>
+</div>
+</a>
+<!--<a href="/zh-CN/news/17" class="news-list-item">-->
+<a class="news-list-item" href="javascript:void(0)">
+<div>
+<img src="assets/img/xinwenbiaoti.png"/>
+                   
+                <span class="news-date">2022年09月01日</span>
+                     
+                <span class="news-break"></span>
+<span class="news-text">サツマイモたちの成長part3</span>
+</div>
+<div>
+<img src="assets/img/bofang.png"/>
+</div>
+</a>
+<!--<a href="/zh-CN/news/16" class="news-list-item">-->
+<a class="news-list-item" href="javascript:void(0)">
+<div>
+<img src="assets/img/xinwenbiaoti.png"/>
+                   
+                <span class="news-date">2022年08月04日</span>
+                     
+                <span class="news-break"></span>
+<span class="news-text">サツマイモ成長part2</span>
+</div>
+<div>
+<img src="assets/img/bofang.png"/>
+</div>
+</a>
+<!--<a href="/zh-CN/news/15" class="news-list-item">-->
+<a class="news-list-item" href="javascript:void(0)">
+<div>
+<img src="assets/img/xinwenbiaoti.png"/>
+                   
+                <span class="news-date">2022年07月01日</span>
+                     
+                <span class="news-break"></span>
+<span class="news-text">サツマイモたちの成長</span>
+</div>
+<div>
+<img src="assets/img/bofang.png"/>
+</div>
+</a>
+<!--<div style="float:right;margin-top:30px">
+            <a href="/zh-CN/news"><img src="/assets/images/gengduo.png"></a>
+        </div>-->
+</div>
+</div>
+</div>
+<div class="hx-bottom">
+<div class="section" style="color:#fff;padding:0px;">
+<p style="margin: 0px; padding: 0px; max-width: 100%; clear: both; min-height: 1em; white-space: pre-wrap; font-family: 微软雅黑, 'Microsoft YaHei', Arial, sans-serif; font-size: 16px; text-align: center; box-sizing: border-box !important; word-wrap: break-word !important;"> </p>
+<p style="margin: 0px; padding: 0px; max-width: 100%; clear: both; min-height: 1em; white-space: pre-wrap; font-family: 微软雅黑, 'Microsoft YaHei', Arial, sans-serif; font-size: 16px; text-align: center; box-sizing: border-box !important; word-wrap: break-word !important;"><span style="margin: 0px; padding: 0px; max-width: 100%; box-sizing: border-box !important; word-wrap: break-word !important; font-size: 14px;">株式会社東上コンサルティング</span></p>
+<p style="margin: 0px; padding: 0px; max-width: 100%; clear: both; min-height: 1em; white-space: pre-wrap; font-family: 微软雅黑, 'Microsoft YaHei', Arial, sans-serif; font-size: 16px; text-align: center; box-sizing: border-box !important; word-wrap: break-word !important;"><span style="margin: 0px; padding: 0px; max-width: 100%; box-sizing: border-box !important; word-wrap: break-word !important; font-size: 14px;">Tojo Consulting Co., Ltd.</span></p>
+<p style="margin: 0px; padding: 0px; max-width: 100%; clear: both; min-height: 1em; white-space: pre-wrap; font-family: 微软雅黑, 'Microsoft YaHei', Arial, sans-serif; font-size: 16px; text-align: center; box-sizing: border-box !important; word-wrap: break-word !important;"><span style="margin: 0px; padding: 0px; max-width: 100%; box-sizing: border-box !important; word-wrap: break-word !important; font-size: 14px;">住 所：〒104-0061 東京都中央区銀座一丁目27番8号 セントラルビル703号    TEL:03-6868-7774</span></p>
+<p style="margin: 0px; padding: 0px; max-width: 100%; clear: both; min-height: 1em; white-space: pre-wrap; font-family: 微软雅黑, 'Microsoft YaHei', Arial, sans-serif; font-size: 16px; box-sizing: border-box !important; word-wrap: break-word !important;"> </p>
+<p style="text-align: center;"><small style="margin: 0px; padding: 0px; max-width: 100%; box-sizing: border-box !important; word-wrap: break-word !important;">© Copyright </small><span style="font-size: 11.6667px;">TOJO CONSULTING CO., LTD</span></p>
+</div>
+</div>
+<script charset="utf-8" src="assets/js/jquery-2.1.0.js"></script>
+<script charset="utf-8" src="assets/js/jquery.jSlider.min.js"></script>
+<script charset="utf-8" src="assets/js/amazeui.js"></script>
+<script charset="utf-8" src="assets/js/common.js"></script>
+<script>
+
+    $('#your-slider').flexslider({
+        playAfterPaused: 5000,
+        before: function(slider) {
+            if (slider._pausedTimer) {
+                window.clearTimeout(slider._pausedTimer);
+                slider._pausedTimer = null;
+            }
+        },
+        after: function(slider) {
+            var pauseTime = slider.vars.playAfterPaused;
+            if (pauseTime && !isNaN(pauseTime) && !slider.playing) {
+                if (!slider.manualPause && !slider.manualPlay && !slider.stopped) {
+                    slider._pausedTimer = window.setTimeout(function() {
+                        slider.play();
+                    }, pauseTime);
+                }
+            }
+        }
+    });
+    if($('#nav-container').width() < 650) {
+        $('#nav-container').css("display","none")
+        var spans = document.getElementsByClassName('news-break')
+        for (var i = 0; i < spans.length; i++) {
+            spans[i].innerHTML = "<br/>"
+        }
+    } else {
+        $('#nav-container').css("display","block")
+    }
+    if ($('#nav-container').width() < 800) {
+        $('.nav > li').css("fontSize","13px")
+        $('.nav > li').css("padding","9px")
+    }
+    if ($('#nav-container').width() > 650 && $('#nav-container').width() <= 768) {
+        $('.news-content').css("justifyContent","start")
+        $('.news-item').css("marginLeft","35px")
+    }
+    $(window).resize(function() {
+        if($('#nav-container').width() < 650) {
+            $('#nav-container').css("display","none")
+        } else {
+            $('#nav-container').css("display","block")
+        }
+    })
+</script>
+</body>
+</html>
